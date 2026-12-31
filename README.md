@@ -47,13 +47,6 @@ Explore all projects and live demos: **https://hp-ai-labs.netlify.app/**
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hariprahash786-glitch&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hariprahash786-glitch&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
 ## Connect
 
 - Website: https://hp-ai-labs.netlify.app/
